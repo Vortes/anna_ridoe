@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    c3474227-4700-4824-9183-2ba6c864fbaa: 26dc53bf-e604-405c-8e3e-a8987014a833/176d0313eda39d1528ff933f69885630/Data/cat_4.mp3
+  Assets:
+    - !<FileAudioTrack/c3474227-4700-4824-9183-2ba6c864fbaa>
+      PackagePath: ""
+  SourceHash: 176d0313eda39d1528ff933f69885630
+  FileHash: fe2ab3017c5739412612c4d614ca6b9d
+  NativePackageItems:
+    []

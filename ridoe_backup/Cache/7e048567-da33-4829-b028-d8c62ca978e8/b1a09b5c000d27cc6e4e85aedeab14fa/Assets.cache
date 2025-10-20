@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    36e84c3a-d617-4e8c-8b15-040e7cbe5a18: 7e048567-da33-4829-b028-d8c62ca978e8/b1a09b5c000d27cc6e4e85aedeab14fa/Data/Thought Bubble.png
+  Assets:
+    - !<FileTexture/36e84c3a-d617-4e8c-8b15-040e7cbe5a18>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 512
+        Height: 352
+  SourceHash: b1a09b5c000d27cc6e4e85aedeab14fa
+  FileHash: ff4a0c75b0ee21ad7ca7ee92b806dd30
+  NativePackageItems:
+    []

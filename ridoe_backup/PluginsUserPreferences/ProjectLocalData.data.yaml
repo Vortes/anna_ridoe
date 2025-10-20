@@ -1,0 +1,11 @@
+data:
+  externalSources:
+    - 08d2b9d8-387c-4c37-b709-7dcef30c0717: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Scripts/ActivateMicrophoneRecorder.ts"
+    - 15208988-5698-4d47-ab34-596754a5007b: "C:/Users/zeyuw/AppData/Local/Snap/Lens Studio/LibraryComponents/SpectaclesUIKit@0.0.8/SpectaclesUIKit.lspkg"
+    - 5ea01dcd-524f-4651-a4ed-fb25ddff2a33: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Textures/Microphone.png"
+    - 60526f97-e7b6-4683-bc8d-689404756d78: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Textures/white.png"
+    - 6ff23f94-bdec-4029-bba9-4cb88e7ba5eb: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Textures/Play.png"
+    - 7249dbee-08cd-43b5-bf78-c4c6ef827e2a: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Render/Echopark.hdr"
+    - b0de8275-eb3c-4444-bbcd-da092a62e4f9: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Shaders/flat.ss_graph"
+    - b48d5f18-2b1a-449b-a96d-77f1d6d24c39: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Scripts/MicrophoneRecorder.ts"
+    - ec253f54-d2e6-4365-83fa-e44cb87a027c: "C:/Users/zeyuw/AppData/Local/Temp/LensStudio_RwjNzv/Template 2/Voice Playback/Assets/Scripts/PlaybackMicrophoneRecorder.ts"

@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    f3a6d68b-739d-4fc4-b94a-26d7a756f8ad: 1255af1a-2ddb-4065-840e-f9c25b742716/6a844dfe5f55a764fcc8226fe84c73b1/Data/cat_1.mp3
+  Assets:
+    - !<FileAudioTrack/f3a6d68b-739d-4fc4-b94a-26d7a756f8ad>
+      PackagePath: ""
+  SourceHash: 6a844dfe5f55a764fcc8226fe84c73b1
+  FileHash: 2b936a7aaa9cf91ffc8319d28dc7077c
+  NativePackageItems:
+    []

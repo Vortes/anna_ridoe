@@ -1,0 +1,50 @@
+﻿if (script.onAwake) {
+    script.onAwake();
+    return;
+}
+function checkUndefined(property, showIfData) {
+    for (var i = 0; i < showIfData.length; i++) {
+        if (showIfData[i][0] && script[showIfData[i][0]] != showIfData[i][1]) {
+            return;
+        }
+    }
+    if (script[property] == undefined) {
+        throw new Error("Input " + property + " was not provided for the object " + script.getSceneObject().name);
+    }
+}
+// @input Component.Image thoughtBubbleImage
+// @input Component.Text thoughtBubbleText
+// @input AssignableType fetchCatFacts
+// @input AssignableType_1 catInteractable
+// @input Component.AnimationPlayer animationPlayer
+// @input Component.Image hintImage
+// @input AssignableType_2 scrollView
+// @input SceneObject scrollViewParent
+// @input Component.ScriptComponent animationStateMachine
+if (!global.BaseScriptComponent) {
+    function BaseScriptComponent() {}
+    global.BaseScriptComponent = BaseScriptComponent;
+    global.BaseScriptComponent.prototype = Object.getPrototypeOf(script);
+    global.BaseScriptComponent.prototype.__initialize = function () {};
+    global.BaseScriptComponent.getTypeName = function () {
+        throw new Error("Cannot get type name from the class, not decorated with @component");
+    };
+}
+var Module = require("../../../../Modules/Src/Assets/Scripts/CatFactAnimator");
+Object.setPrototypeOf(script, Module.CatFactAnimator.prototype);
+script.__initialize();
+let awakeEvent = script.createEvent("OnAwakeEvent");
+awakeEvent.bind(() => {
+    checkUndefined("thoughtBubbleImage", []);
+    checkUndefined("thoughtBubbleText", []);
+    checkUndefined("fetchCatFacts", []);
+    checkUndefined("catInteractable", []);
+    checkUndefined("animationPlayer", []);
+    checkUndefined("hintImage", []);
+    checkUndefined("scrollView", []);
+    checkUndefined("scrollViewParent", []);
+    checkUndefined("animationStateMachine", []);
+    if (script.onAwake) {
+       script.onAwake();
+    }
+});

@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    2252003d-90ee-49ef-9371-75bf9025d23a: d5105e2a-dce5-4ff8-909d-427cbdc17fdc/ad7c9308daa6404c715227f2991ae04e/Data/cat_3.mp3
+  Assets:
+    - !<FileAudioTrack/2252003d-90ee-49ef-9371-75bf9025d23a>
+      PackagePath: ""
+  SourceHash: ad7c9308daa6404c715227f2991ae04e
+  FileHash: 879d938bad4397d0fa784102d324edbe
+  NativePackageItems:
+    []

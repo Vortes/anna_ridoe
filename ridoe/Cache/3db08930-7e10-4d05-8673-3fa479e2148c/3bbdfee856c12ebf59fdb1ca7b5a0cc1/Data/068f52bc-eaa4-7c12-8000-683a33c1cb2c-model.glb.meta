@@ -1,0 +1,55 @@
+- !<AssetImportMetadata/7d2cb06e-06d8-e92f-40ec-29fffb2bd9b7>
+  ImportedAssetIds:
+    .hidden/default: !<reference> c84ade10-69db-49b3-ab85-daa0744eaafe
+    39380b1d8877ef58: !<reference> 1858f117-5013-487e-bc37-ff798ee383f1
+    4e6c8797971782b8: !<reference> 53d17d53-0d38-4d44-9097-29a551602207
+    624f6792bd6e379e: !<reference> 935a9bf1-6907-4ede-8e61-cfcfeed8c6bc
+    7a0dd5cd69df73fa: !<reference> f1427863-11b9-4e5f-9cfe-c4937d80d149
+    7ce917768c69728b: !<reference> 40382dab-208e-41a5-ab25-befe822bd720
+    Materials/default: !<reference> eb0bef8a-25ad-4523-902c-c5338b3d8ddb
+    Materials/default|default|GraphPassInfo: !<reference> 14609c95-819e-424c-9bc4-4f63299e9b36
+    Meshes/model: !<reference> 7da49378-89eb-4c68-bf17-70b1591267db
+    Scene: !<reference> 459868bb-c6c5-4512-8c36-6ee513c77a4b
+    Textures/texture_kd: !<reference> cf67092c-e30e-4f00-a38c-fad4ade90b34
+    Textures/texture_pm-texture_pr: !<reference> 23cda532-15d4-4827-97dd-21d7d559a21c
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> 459868bb-c6c5-4512-8c36-6ee513c77a4b
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 05d16f94-480e-48ad-85d4-c8de688decb0
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitize
+    PersistentIdGenerationAlgorithm: DescriptorBased
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<SingleCompressionSettings>
+        CompressorName: None
+        CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+      Performance Compression: !<SingleCompressionSettings>
+        CompressorName: Performance
+        CompressionSettings: !<TextureCompressionSettings>
+          Level: Medium
+    ExtensionMappings:
+      mesh: None Compression
+      jpeg: Performance Compression
+    Overrides:
+      {}
+- !<ObjectPrefabAssetData/05d16f94-480e-48ad-85d4-c8de688decb0>
+  Prototype: !<ObjectOwner/767a9aac-1922-4570-846b-a8591f5e5587>
+    PackagePath: ""
+    objects:
+      []

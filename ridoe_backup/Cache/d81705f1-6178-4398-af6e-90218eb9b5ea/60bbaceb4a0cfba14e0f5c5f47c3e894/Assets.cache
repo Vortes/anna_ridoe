@@ -1,0 +1,13 @@
+- !<AssetCache>
+  AssetFiles:
+    d29609d2-23fa-43a9-9b55-aec74c5259b3: d81705f1-6178-4398-af6e-90218eb9b5ea/60bbaceb4a0cfba14e0f5c5f47c3e894/Data/9-Slicing_Texture_bubble.png
+  Assets:
+    - !<FileTexture/d29609d2-23fa-43a9-9b55-aec74c5259b3>
+      PackagePath: ""
+      FileInfo: !<FileTextureInfo>
+        Width: 270
+        Height: 170
+  SourceHash: 60bbaceb4a0cfba14e0f5c5f47c3e894
+  FileHash: 79eb86327ecd7714314d204f9021e0f6
+  NativePackageItems:
+    []

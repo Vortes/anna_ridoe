@@ -1,0 +1,50 @@
+- !<AssetImportMetadata/7223c7be-dc9b-4a87-a62b-a9766bfacacc>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> e0211012-5af2-47c4-a76e-fdaa30144894
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> e0211012-5af2-47c4-a76e-fdaa30144894
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7a8cf016-fbfe-4791-9abc-c81ba52c4cc1
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7a8cf016-fbfe-4791-9abc-c81ba52c4cc1>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: bde41591-5c3a-434e-910d-9ab165760c82
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    kittyInteractable: false
+    pairCode: false
+    userName: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - kittyInteractable: !<MappingBased.AssignableType> 00000000-0000-0000-0000-000000000000
+      pairCode: ""
+      userName: ""
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType kittyInteractable
+    - // @input string pairCode
+    - // @input string userName

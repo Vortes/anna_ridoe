@@ -1,0 +1,258 @@
+- !<AssetCache>
+  AssetFiles:
+    {}
+  Assets:
+    []
+  SourceHash: 3594ab9994d9ec4b34171b6695177486
+  FileHash: fca6c824bb01c82aa711f51a9fb95f25
+  NativePackageItems:
+    - !<own> d3ad62ef-09ae-324f-ce7d-c8dff20a43b8
+    - !<own> 7ce06c36-b836-9b83-fbc0-8dcf47cda7d1
+    - !<own> a097b4e5-2cae-4ca0-446c-2ccf0783a6db
+    - !<own> bbc2d56f-fc93-df0f-cee4-c6ac9628ab62
+    - !<own> 30e43250-49b0-415d-5743-3c9b105404f2
+- !<ScriptAssetData/11cc8b16-adca-4d03-bad8-ec40f91f2824>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: A module with animation helpers
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: eed707ad-621d-4d9b-ac60-ef98d08cd17b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    {}
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    -
+      {}
+  ScriptTypes:
+    -
+      {}
+- !<AssetImportMetadata/30e43250-49b0-415d-5743-3c9b105404f2>
+  ImportedAssetIds:
+    NativePackageDescriptor: !<reference> 42e605d0-9804-4bc7-83c5-a1ed8cb19acd
+  ImporterName: NativePackageDescriptorImporter
+  PrimaryAsset: !<reference> 42e605d0-9804-4bc7-83c5-a1ed8cb19acd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    {}
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/686496e4-f35c-419c-8f0d-d0ae674f40c4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 32ffec09-0880-42ec-bcda-9eee2681fd8b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    {}
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    -
+      {}
+  ScriptTypes:
+    -
+      {}
+- !<AssetImportMetadata/7ce06c36-b836-9b83-fbc0-8dcf47cda7d1>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 8742f841-99ed-459d-a51b-fafe48bdf7c8
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 8742f841-99ed-459d-a51b-fafe48bdf7c8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 11cc8b16-adca-4d03-bad8-ec40f91f2824
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/7ee8011b-5a01-4b2a-9082-97d8aa463ef4>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 108e21f6-eadd-46f9-b479-8dd3c0b3c475
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    {}
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    -
+      {}
+  ScriptTypes:
+    -
+      {}
+- !<AssetImportMetadata/a097b4e5-2cae-4ca0-446c-2ccf0783a6db>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 6be4c8d2-a495-41b7-b942-c206376d363a
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 6be4c8d2-a495-41b7-b942-c206376d363a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 7ee8011b-5a01-4b2a-9082-97d8aa463ef4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/bbc2d56f-fc93-df0f-cee4-c6ac9628ab62>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 87cc5d13-612f-4d4b-a3f6-dfb7ee59add8
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 87cc5d13-612f-4d4b-a3f6-dfb7ee59add8
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 686496e4-f35c-419c-8f0d-d0ae674f40c4
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<AssetImportMetadata/d3ad62ef-09ae-324f-ce7d-c8dff20a43b8>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> a36e70df-3e7b-4dee-9510-ee7bcb2ff77c
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> a36e70df-3e7b-4dee-9510-ee7bcb2ff77c
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> f2d97603-a4a6-453f-8788-29ff1cad0e8d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/f2d97603-a4a6-453f-8788-29ff1cad0e8d>
+  SvgIcon: |
+    <svg width="142" height="136" viewBox="0 0 142 136" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0.774902" y="118.111" width="117.81" height="22.7587" rx="8.5" transform="rotate(-45 0.774902 118.111)" fill="#ADFF00"/>
+    <rect x="63.9004" y="8.03247" width="85.1776" height="19.2215" rx="8" transform="rotate(45 63.9004 8.03247)" fill="#ADFF00"/>
+    <rect x="61.0464" y="60.2436" width="59.318" height="22.7587" rx="10" transform="rotate(45 61.0464 60.2436)" fill="#ADFF00"/>
+    <rect x="103.177" y="102.756" width="46.8301" height="20.3636" rx="10" transform="rotate(135 103.177 102.756)" fill="#ADFF00"/>
+    <rect x="142" y="50.7217" width="39.2567" height="16.5771" rx="8" transform="rotate(135 142 50.7217)" fill="#ADFF00"/>
+    <rect x="74.406" y="21.2818" width="38.3103" height="16.5946" rx="8" transform="rotate(135 74.406 21.2818)" fill="#ADFF00"/>
+    <circle cx="111.891" cy="18.7425" r="18.7425" fill="#ADFF00"/>
+    </svg>
+
+  SetupScript:
+    code: ""
+  Description: |
+    Description: Script for managing animation states and transitions in a component-based animation system.
+    It allows the creation of animation states from single clips or blend trees, defines parameters for controlling 
+    animations, and sets up transitions between states based on conditions. The script includes functionality for 
+    debugging and visualizing the state machine and its parameters.
+    
+    
+    api examples :
+
+  VersionMajor: 1
+  VersionMinor: 2
+  VersionPatch: 0
+  ComponentUid: ccb519a6-7cab-4a1f-8df2-aa355f5f5b1a
+  ExportUid: 2d8b8466-01a4-44fd-b76f-fd1ae9206378
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    advanced: false
+    animationPlayer: false
+    createStatesFromClips: false
+    debugText: false
+    displayParameters: false
+    displayStates: false
+    editAnimationStates: false
+    editParameters: false
+    editTransitions: false
+    parameters: false
+    showDebug: false
+    states: false
+    tempClip: false
+    tempInput: false
+    transitions: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - tempClip:
+        clipName: ""
+        threshold: !<float> 0.000000
+      advanced: false
+      tempInput:
+        paramName: ""
+        type: Trigger
+        funcInt: Equal
+        funcFloat: IsLess
+        funcBool: IsLess
+        valueInt: 0
+        valueFloat: !<float> 0.000000
+      animationPlayer: !<reference.AnimationPlayer> 00000000-0000-0000-0000-000000000000
+      editAnimationStates: true
+      createStatesFromClips: false
+      states:
+        []
+      editParameters: false
+      parameters:
+        []
+      editTransitions: false
+      transitions:
+        []
+      showDebug: false
+      debugText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      displayParameters: false
+      displayStates: false
+  ScriptTypes:
+    -
+      {}

@@ -1,0 +1,10 @@
+- !<AssetCache>
+  AssetFiles:
+    029fb99f-d3c4-40fb-8e27-3b9e7cd2e03c: e873a78b-8bb4-fcc5-f324-da957af720e6/d7e4a3d89675d08fa5fe282ba1e47579/Data/HoverAudioTrack.wav
+  Assets:
+    - !<FileAudioTrack/029fb99f-d3c4-40fb-8e27-3b9e7cd2e03c>
+      PackagePath: ""
+  SourceHash: d7e4a3d89675d08fa5fe282ba1e47579
+  FileHash: bdcca17ef0df8d53d5299cadae5c43ce
+  NativePackageItems:
+    []
